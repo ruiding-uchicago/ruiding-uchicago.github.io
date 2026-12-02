@@ -1795,9 +1795,10 @@ html.hr-splashing .hr-legend
     opacity: 0
     transform: translateY(-6px)
 
-// ---------- homepage video pair ----------
-// The two videos sit side by side directly under the profile block, so a
-// first-time visitor meets both before scrolling. Click-to-load facade:
+// ---------- homepage video wall ----------
+// Three videos directly under the profile block: the newest build leads at
+// full width with its caption beside the player, the interview and the
+// method explainer sit as a pair underneath. Click-to-load facade:
 // nothing is requested from YouTube until the visitor presses play, and
 // the poster frame holds the 16:9 window open meanwhile.
 .yt-frame
@@ -1872,8 +1873,8 @@ html.hr-splashing .hr-legend
   background: var(--color-primary)
   transform: translate(-50%, -50%) scale(1.06)
 
-// The pair itself: equal halves, so neither video reads as the secondary one.
-.video-duo
+// Two equal columns: the lead spans both, the other two share the row below.
+.video-trio
   display: grid
   grid-template-columns: 1fr 1fr
   gap: $spacing-6
@@ -1899,6 +1900,32 @@ html.hr-splashing .hr-legend
 // the newest build carries the one accent edge on the page
 .vd-card.vd-new-card
   border-left: 3px solid var(--color-primary)
+
+// The lead card: full width, player left, caption beside it rather than under
+// it, so three videos still fit above the first paragraph.
+.vd-card.vd-lead
+  grid-column: unquote("1 / -1")
+  flex-direction: row
+  align-items: stretch
+  gap: $spacing-5
+
+.vd-lead .yt-frame
+  flex: 0 0 56%
+  min-width: 0
+
+.vd-lead .vd-cap
+  min-width: 0
+  margin: 0
+  justify-content: center
+
+.vd-lead .vd-title
+  font-size: $font-size-xl
+
+.vd-lead .vd-text
+  font-size: $font-size-base
+
+.vd-lead .vd-link
+  margin-top: $spacing-2
 
 .vd-card .yt-frame
   border-radius: $radius-md
@@ -1964,7 +1991,23 @@ html.hr-splashing .hr-legend
   letter-spacing: .02em
   color: var(--color-link)
 
+// below the lead's comfortable width the caption stops reading as a column
+@media (max-width: $breakpoint-lg)
+  .vd-card.vd-lead
+    flex-direction: column
+    gap: 0
+
+  .vd-lead .yt-frame
+    flex: 0 0 auto
+
+  .vd-lead .vd-cap
+    margin-top: $spacing-3
+    justify-content: flex-start
+
+  .vd-lead .vd-link
+    margin-top: auto
+
 @media (max-width: $breakpoint-md)
-  .video-duo
+  .video-trio
     grid-template-columns: 1fr
     gap: $spacing-4
