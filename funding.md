@@ -82,6 +82,12 @@ permalink: /funding/
 </div>
 
 <div class="publication-item">
+    <div class="publication-title">NAIRR Pilot Allocation, NSF &mdash; Principal Investigator (NAIRR260255)</div>
+    <div class="publication-authors">BRAINIAC: Autonomous AI Discovery of Functional Materials and Devices Without an Existing Database</div>
+    <div class="publication-venue">2026&ndash;2027 &middot; 10,000 GPU-hours on SDSC Expanse, with AnvilGPT inference on Purdue Anvil</div>
+</div>
+
+<div class="publication-item">
     <div class="publication-title">Compute Allocation Award, NERSC &mdash; DOE Office of Science (ERCAP0039011)</div>
     <div class="publication-authors">AI-Guided Multi-Fidelity Discovery of PFAS Sensor Materials &mdash; Project m5358</div>
     <div class="publication-venue">2026 &middot; AY 2026 Exploratory</div>
