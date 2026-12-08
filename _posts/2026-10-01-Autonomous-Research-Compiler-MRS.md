@@ -21,4 +21,4 @@ One closed-loop run, replayed: *"Can a remote-gate FET report ppt-class PFOS in 
 
 On **25 computational co-design problems** across sensors, catalysts, batteries, separations, and electronic and photonic devices, the loop averages **94.71 out of 100**. Two commercial frontier models score 74.38 and 70.30 under the same solver-based evaluation, and neither abstained on the three problems whose correct answer is to recommend nothing. Widening the search gave new best designs in seven studies, including a 4.04-fold increase in simulated deliverable methane and a sustained battery discharge rate raised from 1.0 C to 1.825 C.
 
-Poster at **MRS Fall 2026**, Symposium MT01, with Yuxin Chen and Junhong Chen.
+Poster at **MRS Fall 2026**, Symposium MT01, with Yuxin Chen and Junhong Chen. The full paper is now on arXiv: [arXiv:2612.08604](https://arxiv.org/abs/2612.08604).

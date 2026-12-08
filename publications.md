@@ -142,6 +142,13 @@ permalink: /publications/
 </div>
 
 <div class="publication-item">
+    <div class="publication-title">The Autonomous Research Compiler for Physics-Verified Device Design (ARC)</div>
+    <div class="publication-authors"><strong>Rui Ding</strong>, Junhong Chen, and Yuxin Chen</div>
+    <div class="publication-venue">arXiv preprint (2026); under review</div>
+    <p class="text-sm mt-2"><a href="https://arxiv.org/abs/2612.08604" target="_blank">arXiv:2612.08604</a></p>
+</div>
+
+<div class="publication-item">
     <div class="publication-title">PALM: Physics-Aware Leakage Minimizer</div>
     <div class="publication-authors">Rodrigo P. Ferreira, Ruijie Zhu, <strong>Rui Ding</strong>, Haihui Pu, Yuxin Chen, and Junhong Chen</div>
     <div class="publication-venue">Machine Learning and the Physical Sciences (ML4PS), at NeurIPS 2026</div>
@@ -200,12 +207,6 @@ permalink: /publications/
     <div class="publication-title">Nano-AI Convergence: Accelerating Materials Discovery and Overcoming Device Variability in Nanotechnology</div>
     <div class="publication-authors">Haihui Pu*, <strong>Rui Ding</strong>*, Tetyana Ignatova, Eric A. Josephs, Yuxin Chen, Wei Chen, and Junhong Chen</div>
     <div class="publication-venue">Under review at Digital Discovery</div>
-</div>
-
-<div class="publication-item">
-    <div class="publication-title">Compiling Literature into Device States for Verifier-Gated Closed-Loop Design (ARC)</div>
-    <div class="publication-authors"><strong>Rui Ding</strong> et al.</div>
-    <div class="publication-venue">Under review</div>
 </div>
 
 <div class="section-header mt-8">
