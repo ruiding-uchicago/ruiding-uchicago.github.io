@@ -1,11 +1,11 @@
 ---
 layout: post
-title: "An OpenAI Research Workspace for the Group"
+title: "An OpenAI Research Workspace for My Group"
 date: 2026-10-13
 ---
 
-Our application to **ChatGPT for Academic Researchers** was approved: a Pro-level research workspace, five seats, free for twelve months. It is access rather than a cash award, but it is access the whole group can use.
+My application to **ChatGPT for Academic Researchers** was approved: a Pro-level research workspace, five seats, free for twelve months. It is access rather than a cash award, but it is access my whole group can use.
 
-It pairs with the [Claude credits]({% post_url 2026-10-07-Anthropic-AI-for-Science-Credits %}) from last week. The agent stack runs on Claude as its base model; this one mostly buys headroom for coding agents, deep literature work, and the day-to-day tooling around the research loop.
+It pairs with the [Claude credits]({% post_url 2026-10-07-Anthropic-AI-for-Science-Credits %}) from last week. My agent stack runs on Claude as its base model; this one mostly buys headroom for coding agents, deep literature work, and the day-to-day tooling around my research loop.
 
 Thanks to OpenAI for supporting academic work. The autonomous discovery work now has support from both frontier labs, and the seats go to the people doing it.

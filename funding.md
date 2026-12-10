@@ -84,7 +84,7 @@ permalink: /funding/
     <div class="card">
         <span class="tag tag-primary mb-4">2026</span>
         <h3 class="feature-title">OpenAlex Full-Text Usage Credits ($5K)</h3>
-        <p class="text-muted mb-2">OurResearch &middot; about 500,000 full-text downloads, through December 2027</p>
+        <p class="text-muted mb-2">OurResearch &middot; PI &middot; about 500,000 full-text downloads, through December 2027</p>
         <p class="feature-description">A licensed source for the open-access full text the compiler reads.</p>
     </div>
 </div>
@@ -96,7 +96,7 @@ permalink: /funding/
 <div class="publication-item">
     <div class="publication-title">NAIRR Pilot Allocation, NSF &mdash; Principal Investigator (NAIRR260255)</div>
     <div class="publication-authors">BRAINIAC: Autonomous AI Discovery of Functional Materials and Devices Without an Existing Database</div>
-    <div class="publication-venue">2026&ndash;2027 &middot; 10,000 GPU-hours on SDSC Expanse, with AnvilGPT inference on Purdue Anvil</div>
+    <div class="publication-venue">2026&ndash;2027 &middot; 10,000 H100 GPU-hours on SDSC Expanse, with AnvilGPT inference on Purdue Anvil</div>
 </div>
 
 <div class="publication-item">
