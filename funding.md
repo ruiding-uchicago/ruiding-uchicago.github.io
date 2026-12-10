@@ -56,7 +56,7 @@ permalink: /funding/
     <h2 class="section-title">Industry AI Research Support</h2>
 </div>
 
-<div class="grid grid-cols-2 mt-4 mb-4">
+<div class="grid grid-cols-3 mt-4 mb-4">
     <div class="card">
         <span class="tag tag-primary mb-4">2026</span>
         <h3 class="feature-title">Anthropic Claude Usage Credits Award ($20K)</h3>
@@ -74,6 +74,12 @@ permalink: /funding/
         <h3 class="feature-title">Google Cloud Research Credits Program ($5K)</h3>
         <p class="text-muted mb-2">Gemini model credits &middot; Project #441314083982</p>
         <p class="feature-description">Model and cloud compute for literature-scale compilation and screening.</p>
+    </div>
+    <div class="card">
+        <span class="tag tag-primary mb-4">2026</span>
+        <h3 class="feature-title">Google Antigravity Research Acceleration</h3>
+        <p class="text-muted mb-2">Highest usage tier, 6 months &middot; Gemini 4 Argon and Gemini 4 Carbon</p>
+        <p class="feature-description">Agentic coding capacity for building and running the discovery loop.</p>
     </div>
     <div class="card">
         <span class="tag tag-primary mb-4">2026</span>
