@@ -126,7 +126,7 @@ Electrocatalysis (OER/HER catalysts, fuel cell and water electrolyzer membrane e
 Rui is open to collaboration. Two kinds especially: (1) materials/device experimental scientists who want AI to accelerate their discovery, and (2) ML/AI researchers who want a real, high-impact downstream application for their methods. The best way to start a conversation is email: ruiding@uchicago.edu.
 
 == SELECTED TALKS & PRESENTATIONS ==
-- MRS Fall 2026, Symposium MT01, Boston MA, Dec 2026: poster on ARC (accepted).
+- MRS Fall 2026, Symposium MT01, Boston MA, Dec 2026: poster on ARC (presented).
 - SLAS2027 International Conference and Exhibition, San Diego CA, Jan 30 - Feb 3 2027: poster on ARC, "Compiling Literature into Device States for Verifier-Gated Closed-Loop Design" (accepted; same work as the MRS MT01 poster).
 - NSF National Network of AI-Programmable Cloud Laboratories Summit (PoLARIS kickoff), Washington DC, 2026: PoLARIS platform demonstration.
 - ICLR 2026 AI4Mat workshop (Spotlight Oral, T3), Brazil, 2026.
